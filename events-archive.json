@@ -4854,6 +4854,203 @@
    "date": "2026-11-26",
    "time": "18:00:00",
    "url": "https://mandalaybay.mgmresorts.com/en/entertainment.html"
+  },
+  {
+   "venue": "Las Vegas Motor Speedway",
+   "title": "Thanksgiving E.T. Bracket Nationals",
+   "date": "2026-11-27",
+   "time": "",
+   "url": "https://www.lvms.com/events/et-bracket-series/",
+   "type": "sports"
+  },
+  {
+   "venue": "Las Vegas Motor Speedway",
+   "title": "USLCI Legends Road Course Series",
+   "date": "2026-11-27",
+   "time": "",
+   "url": "https://www.lvms.com/events/",
+   "type": "sports"
+  },
+  {
+   "venue": "Fontainebleau",
+   "title": "Grasshopper",
+   "date": "2026-11-27",
+   "time": "",
+   "url": "https://www.fontainebleaulasvegas.com/entertainment/grasshopper/",
+   "type": "concert"
+  },
+  {
+   "venue": "Lee's Family Forum",
+   "title": "Henderson Silver Knights vs. Abbotsford Canucks",
+   "date": "2026-11-27",
+   "time": "13:00:00",
+   "url": "https://www.leesfamilyforum.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "Reynolds Hall",
+   "title": "Elf the Musical (Touring)",
+   "date": "2026-11-27",
+   "time": "14:00:00",
+   "url": "https://www.thesmithcenter.com/venue/reynolds-hall/",
+   "type": "arts"
+  },
+  {
+   "venue": "Michelob ULTRA Arena",
+   "title": "Players Era 16 Men's Tournament - Session 6",
+   "date": "2026-11-27",
+   "time": "17:30:00",
+   "url": "https://mandalaybay.mgmresorts.com/en/entertainment.html"
+  },
+  {
+   "venue": "Grey Witch",
+   "title": "The Happy Hours",
+   "date": "2026-11-27",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6acd259423cba70001818727",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "South Point Showroom",
+   "title": "Frankie Scinta: The Showman",
+   "date": "2026-11-27",
+   "time": "19:00",
+   "url": "https://am.ticketmaster.com/southpoint/buy?id=MTU1",
+   "type": "concert"
+  },
+  {
+   "venue": "Westgate International Theater",
+   "title": "Frankie Moreno",
+   "date": "2026-11-27",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/frankie-moreno-las-vegas-nevada-11-27-2026/event/170064F1F30AB4F9",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-23T00:54:39.379Z",
+    "from": 64.1
+   }
+  },
+  {
+   "venue": "MGM Grand Garden Arena",
+   "title": "Journey",
+   "date": "2026-11-27",
+   "time": "19:30:00",
+   "url": "https://mgmgrand.mgmresorts.com/en/entertainment.html",
+   "type": "concert"
+  },
+  {
+   "venue": "Reynolds Hall",
+   "title": "Elf the Musical (Touring)",
+   "date": "2026-11-27",
+   "time": "19:30:00",
+   "url": "https://www.thesmithcenter.com/venue/reynolds-hall/",
+   "type": "arts"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Outlaw Duo",
+   "date": "2026-11-27",
+   "time": "20:00",
+   "url": "",
+   "type": "concert"
+  },
+  {
+   "venue": "The Colosseum",
+   "title": "Viva La Lisa",
+   "date": "2026-11-27",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/viva-la-lisa-las-vegas-nevada-11-27-2026/event/3900647BA2252CC4",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 261,
+    "checked": "2026-11-23T00:55:02.394Z",
+    "from": 169
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Fontainebleau",
+   "title": "Grasshopper Three In Love",
+   "date": "2026-11-27",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/grasshopper-three-in-love-las-vegas-nevada-11-27-2026/event/17006512B18BBEE3",
+   "type": "concert",
+   "tickets": {
+    "box": 109,
+    "resale": 0,
+    "checked": "2026-11-23T00:55:05.310Z",
+    "from": 126.61
+   }
+  },
+  {
+   "venue": "Encore Theater",
+   "title": "Scott Bradlee's Postmodern Jukebox - The Future Is Vintage World Tour",
+   "date": "2026-11-27",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/scott-bradlees-postmodern-jukebox-the-future-las-vegas-nevada-11-27-2026/event/1700649CBB3BDF71",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-23T00:55:25.326Z",
+    "from": 61.04
+   }
+  },
+  {
+   "venue": "Golden Nugget Showroom",
+   "title": "Ambrosia",
+   "date": "2026-11-27",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/ambrosia-las-vegas-nevada-11-27-2026/event/170064E8B144CC03",
+   "type": "concert"
+  },
+  {
+   "venue": "Sphere",
+   "title": "Eagles Live at Sphere",
+   "date": "2026-11-27",
+   "time": "20:30:00",
+   "url": "https://www.ticketmaster.com/eagles-live-at-sphere-las-vegas-nevada-11-27-2026/event/17006484FEDB1E41",
+   "type": "concert",
+   "tickets": {
+    "box": 38,
+    "resale": 0,
+    "checked": "2026-11-23T00:55:49.034Z",
+    "from": 657.5
+   }
+  },
+  {
+   "venue": "T-Mobile Arena",
+   "title": "T-Mobile Arena Players Era 16 Men's Tournament - Session 6",
+   "date": "2026-11-27",
+   "time": "20:30:00",
+   "url": "https://www.t-mobilearena.com/events"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Eres Emo?",
+   "date": "2026-11-27",
+   "time": "21:00",
+   "url": "https://www.ticketmaster.com/eres-emo-las-vegas-nevada-11-27-2026/event/17006530F9AE6E30",
+   "type": "concert"
+  },
+  {
+   "venue": "Brooklyn Bowl",
+   "title": "Club 90's Presents 2010's Night",
+   "date": "2026-11-27",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/club-90s-presents-2010s-night-las-vegas-nevada-11-27-2026/event/170065538B8B72DF",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 1656,
+    "resale": 0,
+    "checked": "2026-11-23T00:56:11.783Z",
+    "from": 15
+   }
   }
  ]
 }
