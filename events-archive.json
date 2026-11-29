@@ -5051,6 +5051,205 @@
     "checked": "2026-11-23T00:56:11.783Z",
     "from": 15
    }
+  },
+  {
+   "venue": "Las Vegas Motor Speedway",
+   "title": "Thanksgiving E.T. Bracket Nationals",
+   "date": "2026-11-28",
+   "time": "",
+   "url": "https://www.lvms.com/events/et-bracket-series/",
+   "type": "sports"
+  },
+  {
+   "venue": "Las Vegas Motor Speedway",
+   "title": "USLCI Legends Road Course Series",
+   "date": "2026-11-28",
+   "time": "",
+   "url": "https://www.lvms.com/events/",
+   "type": "sports"
+  },
+  {
+   "venue": "T-Mobile Arena",
+   "title": "Vegas Golden Knights vs. Montreal Canadiens",
+   "date": "2026-11-28",
+   "time": "13:00:00",
+   "url": "https://www.t-mobilearena.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "TVAS",
+     "SCRIPPS"
+    ]
+   }
+  },
+  {
+   "venue": "Reynolds Hall",
+   "title": "Elf the Musical (Touring)",
+   "date": "2026-11-28",
+   "time": "14:00:00",
+   "url": "https://www.thesmithcenter.com/venue/reynolds-hall/",
+   "type": "arts"
+  },
+  {
+   "venue": "Fontainebleau",
+   "title": "Grasshopper Three In Love",
+   "date": "2026-11-28",
+   "time": "17:00:00",
+   "url": "https://www.ticketmaster.com/grasshopper-three-in-love-las-vegas-nevada-11-28-2026/event/17006512B18FBEE7",
+   "type": "concert",
+   "tickets": {
+    "box": 95,
+    "resale": 0,
+    "checked": "2026-11-25T00:17:33.447Z",
+    "from": 89.91
+   }
+  },
+  {
+   "venue": "Allegiant Stadium",
+   "title": "UNLV Rebels Football vs. Nevada Wolfpack Football",
+   "date": "2026-11-28",
+   "time": "18:00:00",
+   "url": "https://www.allegiantstadium.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "CBSSN"
+    ]
+   }
+  },
+  {
+   "venue": "Grey Witch",
+   "title": "PSYCROPTIC",
+   "date": "2026-11-28",
+   "time": "18:30",
+   "url": "https://dice.fm/event/6a603f2e336f1500014a512e",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "PH Live",
+   "title": "Vu Tru \"Say Hi\"",
+   "date": "2026-11-28",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/vu-tru-say-hi-las-vegas-nevada-11-28-2026/event/39006539DA086369",
+   "type": "arts",
+   "tickets": {
+    "box": 485,
+    "resale": 0,
+    "checked": "2026-11-25T00:17:36.106Z",
+    "from": 248.62
+   }
+  },
+  {
+   "venue": "South Point Showroom",
+   "title": "Frankie Scinta: The Showman",
+   "date": "2026-11-28",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/frankie-scinta-the-showman-las-vegas-nevada-11-28-2026/event/17006514DF9F3FB7",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-25T00:17:56.314Z",
+    "from": 34.52
+   }
+  },
+  {
+   "venue": "MGM Grand Garden Arena",
+   "title": "Jonas Brothers: The Burning Up Tour All Over Again",
+   "date": "2026-11-28",
+   "time": "19:30:00",
+   "url": "https://www.axs.com/events/1566277/jonas-brothers-tickets?skin=grandgarden",
+   "type": "concert"
+  },
+  {
+   "venue": "Michelob ULTRA Arena",
+   "title": "Players Era 16 Men's Tournament - Championship",
+   "date": "2026-11-28",
+   "time": "19:30:00",
+   "url": "https://mandalaybay.mgmresorts.com/en/entertainment.html"
+  },
+  {
+   "venue": "Reynolds Hall",
+   "title": "Elf the Musical (Touring)",
+   "date": "2026-11-28",
+   "time": "19:30:00",
+   "url": "https://www.thesmithcenter.com/venue/reynolds-hall/",
+   "type": "arts"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Deuces Wild",
+   "date": "2026-11-28",
+   "time": "20:00",
+   "url": "",
+   "type": "concert"
+  },
+  {
+   "venue": "The Colosseum",
+   "title": "Viva La Lisa",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/viva-la-lisa-las-vegas-nevada-11-28-2026/event/3900647BA21F2CC1",
+   "type": "concert",
+   "tickets": {
+    "box": 2,
+    "resale": 348,
+    "checked": "2026-11-19T21:32:52.281Z",
+    "from": 369
+   }
+  },
+  {
+   "venue": "Resorts World Theatre",
+   "title": "Wang Feng",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.rwlasvegas.com/entertainment/"
+  },
+  {
+   "venue": "Pearl Concert Theater",
+   "title": "Alicia Villarreal - Bendita Locura Tour 2026",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1486758/alicia-villarreal-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Sphere",
+   "title": "Eagles Live at Sphere",
+   "date": "2026-11-28",
+   "time": "20:30:00",
+   "url": "https://www.ticketmaster.com/eagles-live-at-sphere-las-vegas-nevada-11-28-2026/event/17006484FEE01E4B",
+   "type": "concert",
+   "tickets": {
+    "box": 120,
+    "resale": 0,
+    "checked": "2026-11-25T00:18:18.570Z",
+    "from": 457.5
+   }
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Reggaetón Y2K",
+   "date": "2026-11-28",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/reggaeton-y2k-las-vegas-nevada-11-28-2026/event/1700651C3E2E3AF9",
+   "type": "concert"
+  },
+  {
+   "venue": "Brooklyn Bowl",
+   "title": "Punchis Punchis: Banda Rave Experience",
+   "date": "2026-11-28",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/punchis-punchis-banda-rave-experience-las-vegas-nevada-11-28-2026/event/17006519A10D9830",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 1461,
+    "resale": 0,
+    "checked": "2026-11-25T00:18:40.392Z",
+    "from": 29
+   }
   }
  ]
 }
