@@ -4768,7 +4768,7 @@
    "title": "Thanksgiving E.T. Bracket Nationals",
    "date": "2026-11-24",
    "time": "",
-   "url": "https://www.lvms.com/events/et-bracket-series/",
+   "url": "https://www.lvms.com/events/",
    "type": "sports"
   },
   {
@@ -4798,7 +4798,7 @@
    "title": "Thanksgiving E.T. Bracket Nationals",
    "date": "2026-11-25",
    "time": "",
-   "url": "https://www.lvms.com/events/et-bracket-series/",
+   "url": "https://www.lvms.com/events/",
    "type": "sports"
   },
   {
@@ -4838,7 +4838,7 @@
    "title": "Thanksgiving E.T. Bracket Nationals",
    "date": "2026-11-26",
    "time": "",
-   "url": "https://www.lvms.com/events/et-bracket-series/",
+   "url": "https://www.lvms.com/events/",
    "type": "sports"
   },
   {
@@ -4860,7 +4860,7 @@
    "title": "Thanksgiving E.T. Bracket Nationals",
    "date": "2026-11-27",
    "time": "",
-   "url": "https://www.lvms.com/events/et-bracket-series/",
+   "url": "https://www.lvms.com/events/",
    "type": "sports"
   },
   {
@@ -5057,7 +5057,7 @@
    "title": "Thanksgiving E.T. Bracket Nationals",
    "date": "2026-11-28",
    "time": "",
-   "url": "https://www.lvms.com/events/et-bracket-series/",
+   "url": "https://www.lvms.com/events/",
    "type": "sports"
   },
   {
@@ -5250,6 +5250,83 @@
     "checked": "2026-11-25T00:18:40.392Z",
     "from": 29
    }
+  },
+  {
+   "venue": "Las Vegas Motor Speedway",
+   "title": "Thanksgiving E.T. Bracket Nationals",
+   "date": "2026-11-29",
+   "time": "",
+   "url": "https://www.lvms.com/events/",
+   "type": "sports"
+  },
+  {
+   "venue": "Las Vegas Motor Speedway",
+   "title": "USLCI Legends Road Course Series",
+   "date": "2026-11-29",
+   "time": "",
+   "url": "https://www.lvms.com/events/",
+   "type": "sports"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Gospel Brunch",
+   "date": "2026-11-29",
+   "time": "10:00:00",
+   "url": "https://www.ticketmaster.com/gospel-brunch-las-vegas-nevada-11-29-2026/event/1700652C0F8EE991",
+   "type": "concert"
+  },
+  {
+   "venue": "Reynolds Hall",
+   "title": "Elf the Musical (Touring)",
+   "date": "2026-11-29",
+   "time": "14:00:00",
+   "url": "https://www.thesmithcenter.com/venue/reynolds-hall/",
+   "type": "arts"
+  },
+  {
+   "venue": "PH Live",
+   "title": "Mat Nham Mat Mo | HIEUTHUHAI Live Concert",
+   "date": "2026-11-29",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/mat-nham-mat-mo-hieuthuhai-live-las-vegas-nevada-11-29-2026/event/39006539DA8C636E",
+   "type": "arts",
+   "tickets": {
+    "box": 1097,
+    "resale": 0,
+    "checked": "2026-11-25T00:31:18.747Z",
+    "from": 108.26
+   }
+  },
+  {
+   "venue": "Reynolds Hall",
+   "title": "Elf the Musical (Touring)",
+   "date": "2026-11-29",
+   "time": "19:30:00",
+   "url": "https://www.thesmithcenter.com/venue/reynolds-hall/",
+   "type": "arts"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Deuces Wild",
+   "date": "2026-11-29",
+   "time": "20:00",
+   "url": "",
+   "type": "concert"
+  },
+  {
+   "venue": "The Colosseum",
+   "title": "Viva La Lisa",
+   "date": "2026-11-29",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/viva-la-lisa-las-vegas-nevada-11-29-2026/event/39006496CA45E33B",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-25T00:31:38.804Z",
+    "from": 140.4
+   },
+   "soldOut": true
   }
  ]
 }
