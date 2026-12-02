@@ -5335,6 +5335,22 @@
    "time": "19:00",
    "url": "https://am.ticketmaster.com/southpoint/buy?id=MzE=",
    "type": "concert"
+  },
+  {
+   "venue": "South Point Showroom",
+   "title": "Miss Rodeo America Pageant",
+   "date": "2026-12-01",
+   "time": "19:00",
+   "url": "https://am.ticketmaster.com/southpoint/buy?id=MzE=",
+   "type": "concert"
+  },
+  {
+   "venue": "Lee's Family Forum",
+   "title": "Henderson Silver Knights vs. San Diego Gulls",
+   "date": "2026-12-01",
+   "time": "19:00:00",
+   "url": "https://www.leesfamilyforum.com/events",
+   "type": "sports"
   }
  ]
 }
