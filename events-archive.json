@@ -5446,6 +5446,172 @@
    "time": "22:00:00",
    "url": "https://www.ticketmaster.com/larry-fleet-las-vegas-nevada-12-03-2026/event/170064F7E38A650F",
    "type": "concert"
+  },
+  {
+   "venue": "Thomas & Mack Center",
+   "title": "National Finals Rodeo",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://www.thomasandmack.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Las Vegas Motor Speedway",
+   "title": "Summit Racing Equipment Mayhem",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://www.lvms.com/events/summit-mayhem/",
+   "type": "sports"
+  },
+  {
+   "venue": "Grey Witch",
+   "title": "Archer Oh w Chicano Mosh, Mona Vera",
+   "date": "2026-12-04",
+   "time": "17:00",
+   "url": "https://dice.fm/event/6ac3c7c515081500012778f4",
+   "end": "21:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Virgin Theater",
+   "title": "Tuff-N-Uff 159: Fazil vs Simón",
+   "date": "2026-12-04",
+   "time": "17:00",
+   "url": "https://virginhotelslv.com/event/goldchain-dao-presents-tuff-n-uff-159-fazil-vs-simon/",
+   "type": "concert"
+  },
+  {
+   "venue": "South Point Showroom",
+   "title": "Miss Rodeo America Pageant",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "url": "https://am.ticketmaster.com/southpoint/buy?id=MzE=",
+   "type": "concert"
+  },
+  {
+   "venue": "Michelob ULTRA Arena",
+   "title": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.axs.com/events/1587657/trans-siberian-orchestra-the-ghosts-of-christmas-eve-friday-12042026-tickets",
+   "type": "concert"
+  },
+  {
+   "venue": "Palazzo Theatre",
+   "title": "Mark Normand",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/mark-normand-las-vegas-nevada-12-04-2026/event/17006458E0629A4D",
+   "type": "arts"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Deuces Wild",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "",
+   "type": "concert"
+  },
+  {
+   "venue": "Dolby Live",
+   "title": "Matt Rife: Stay Golden World Tour",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/matt-rife-stay-golden-world-tour-las-vegas-nevada-12-04-2026/event/2E0064A6E9674385",
+   "age21": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Fontainebleau",
+   "title": "Dierks Bentley",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/dierks-bentley-las-vegas-nevada-12-04-2026/event/170064EAD77A9115",
+   "type": "concert"
+  },
+  {
+   "venue": "Pearl Concert Theater",
+   "title": "Sin Bandera",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1513109/sin-bandera-tickets?=palmscasinoresort",
+   "type": "concert"
+  },
+  {
+   "venue": "Westgate International Theater",
+   "title": "Barry Manilow",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-12-04-2026/event/170062F0FD686374",
+   "type": "concert"
+  },
+  {
+   "venue": "Sphere",
+   "title": "Eagles Live at Sphere",
+   "date": "2026-12-04",
+   "time": "20:30:00",
+   "url": "https://www.ticketmaster.com/eagles-live-at-sphere-las-vegas-nevada-12-04-2026/event/17006483D6F9FC58",
+   "type": "concert"
+  },
+  {
+   "venue": "Resorts World Theatre",
+   "title": "Gary Allan",
+   "date": "2026-12-04",
+   "time": "20:30:00",
+   "url": "https://www.rwlasvegas.com/entertainment/",
+   "type": "concert"
+  },
+  {
+   "venue": "PH Live",
+   "title": "An Evening With Jeff Foxworthy And Larry The Cable Guy",
+   "date": "2026-12-04",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/an-evening-with-jeff-foxworthy-and-las-vegas-nevada-12-04-2026/event/3900650EE958A2F0",
+   "type": "arts"
+  },
+  {
+   "venue": "Voltaire",
+   "title": "Dita Von Teese",
+   "date": "2026-12-04",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/dita-von-teese-las-vegas-nevada-12-04-2026/event/17006513D3BB499D",
+   "age21": true,
+   "type": "arts"
+  },
+  {
+   "venue": "Brooklyn Bowl",
+   "title": "Hooey Presents: Cross Canadian Ragweed",
+   "date": "2026-12-04",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/hooey-presents-cross-canadian-ragweed-las-vegas-nevada-12-04-2026/event/170064FCD11330E0",
+   "age21": true,
+   "type": "concert"
+  },
+  {
+   "venue": "24 Oxford",
+   "title": "Whitey Morgan & the 78s",
+   "date": "2026-12-04",
+   "time": "21:30:00",
+   "url": "https://www.ticketmaster.com/whitey-morgan-the-78s-las-vegas-nevada-12-04-2026/event/1700652AE33241DB",
+   "type": "concert"
+  },
+  {
+   "venue": "Golden Nugget Showroom",
+   "title": "Pat Green",
+   "date": "2026-12-04",
+   "time": "22:00:00",
+   "url": "https://www.ticketmaster.com/pat-green-las-vegas-nevada-12-04-2026/event/170064D1D77FE95D",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-11-07T20:38:16.257Z"
+  },
+  {
+   "venue": "Golden Nugget Showroom",
+   "title": "Colin Stough",
+   "date": "2026-12-04",
+   "time": "22:00:00",
+   "url": "https://www.ticketmaster.com/colin-stough-las-vegas-nevada-12-04-2026/event/1700656C7B72765F",
+   "type": "concert"
   }
  ]
 }
