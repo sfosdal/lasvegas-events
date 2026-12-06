@@ -5620,6 +5620,259 @@
    "time": "22:00:00",
    "url": "https://www.ticketmaster.com/colin-stough-las-vegas-nevada-12-04-2026/event/1700656C7B72765F",
    "type": "concert"
+  },
+  {
+   "venue": "Thomas & Mack Center",
+   "title": "National Finals Rodeo",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://www.thomasandmack.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "T-Mobile Arena",
+   "title": "Vegas Golden Knights vs. Winnipeg Jets",
+   "date": "2026-12-05",
+   "time": "16:00:00",
+   "url": "https://www.t-mobilearena.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "SNW",
+     "NHLN",
+     "SCRIPPS"
+    ]
+   }
+  },
+  {
+   "venue": "MGM Grand Garden Arena",
+   "title": "The Red Clay Strays w/ Muscadine Bloodline",
+   "date": "2026-12-05",
+   "time": "18:30:00",
+   "url": "https://www.mgmgrand.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Lee's Family Forum",
+   "title": "Desert Dogs vs Mammoth",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "url": "https://leesfamilyforum.com/desert-dogs-vs-mammoth-december-5-2026/",
+   "type": "sports"
+  },
+  {
+   "venue": "South Point Showroom",
+   "title": "Miss Rodeo America Pageant",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "url": "https://am.ticketmaster.com/southpoint/buy?id=MzE=",
+   "type": "concert"
+  },
+  {
+   "venue": "Westgate International Theater",
+   "title": "Barry Manilow",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-12-05-2026/event/170062F0FD6A6376",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T01:14:20.946Z",
+    "from": 80.84
+   }
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Dweezil Zappa DZ20: Like Father, Like Son",
+   "date": "2026-12-05",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/dweezil-zappa-dz20-like-father-like-las-vegas-nevada-12-05-2026/event/170064B1FB07DC83",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T01:45:22.774Z",
+    "from": 72
+   }
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Phil Stendek",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "url": "",
+   "type": "concert"
+  },
+  {
+   "venue": "Grey Witch",
+   "title": "Krampus Fest",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6af893074b81730001362b18",
+   "type": "concert"
+  },
+  {
+   "venue": "The Colosseum",
+   "title": "Rascal Flatts",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/rascal-flatts-las-vegas-nevada-12-05-2026/event/390064E29A59174B",
+   "type": "concert",
+   "tickets": {
+    "box": 67,
+    "resale": 132,
+    "checked": "2026-12-02T01:14:43.149Z",
+    "from": 79
+   }
+  },
+  {
+   "venue": "PH Live",
+   "title": "Bailey Zimmerman | Official Caesars Ticket + Hotel Deals",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://travel.ticketmaster.com/en-US/package-forward/89488862?_uid=2d1a81bc-09c6-45ae-ba80-43c6cfcac5ca&utm_source=Caesars_TM&utm_medium=TM_ADP_BaileyZimmerman1205",
+   "type": "concert"
+  },
+  {
+   "venue": "PH Live",
+   "title": "Bailey Zimmerman",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/bailey-zimmerman-las-vegas-nevada-12-05-2026/event/390064901B3786FD",
+   "type": "concert",
+   "tickets": {
+    "box": 741,
+    "resale": 255,
+    "checked": "2026-12-02T01:14:47.129Z",
+    "from": 29.59
+   }
+  },
+  {
+   "venue": "Fontainebleau",
+   "title": "Dierks Bentley",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/dierks-bentley-las-vegas-nevada-12-05-2026/event/170064EAD782913B",
+   "type": "concert",
+   "tickets": {
+    "box": 765,
+    "resale": 43,
+    "checked": "2026-12-02T01:14:49.375Z",
+    "from": 56
+   }
+  },
+  {
+   "venue": "Palazzo Theatre",
+   "title": "Kathleen Madigan: Flying Cats & Marching Armadillos Tour",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/kathleen-madigan-flying-cats-marching-armadillos-las-vegas-nevada-12-05-2026/event/1700644BFBA4D431",
+   "type": "arts",
+   "tickets": {
+    "box": 1,
+    "resale": 0,
+    "checked": "2026-11-19T22:42:07.548Z",
+    "from": 45
+   }
+  },
+  {
+   "venue": "Sphere",
+   "title": "Eagles Live at Sphere",
+   "date": "2026-12-05",
+   "time": "20:30:00",
+   "url": "https://www.ticketmaster.com/eagles-live-at-sphere-las-vegas-nevada-12-05-2026/event/17006483D6FAFC5E",
+   "type": "concert",
+   "tickets": {
+    "box": 73,
+    "resale": 0,
+    "checked": "2026-12-02T01:15:12.438Z",
+    "from": 332.5
+   }
+  },
+  {
+   "venue": "Resorts World Theatre",
+   "title": "Chris Young",
+   "date": "2026-12-05",
+   "time": "20:30:00",
+   "url": "https://www.rwlasvegas.com/entertainment/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Venetian Theatre",
+   "title": "Clay Walker: Doin' What I Love Tour",
+   "date": "2026-12-05",
+   "time": "20:30:00",
+   "url": "https://www.ticketmaster.com/clay-walker-doin-what-i-love-las-vegas-nevada-12-05-2026/event/170064A5DB957E9E",
+   "type": "concert",
+   "tickets": {
+    "box": 386,
+    "resale": 47,
+    "checked": "2026-12-02T01:15:14.473Z",
+    "from": 45
+   }
+  },
+  {
+   "venue": "24 Oxford",
+   "title": "Jenna Paulette’s 2nd Annual Late Night Roundup",
+   "date": "2026-12-05",
+   "time": "21:00",
+   "url": "https://virginhotelslv.com/event/jenna-paulettes-2nd-annual-nfr-late-night-roundup/",
+   "type": "concert"
+  },
+  {
+   "venue": "Backstage Bar & Billiards",
+   "title": "Dark Wave Holiday",
+   "date": "2026-12-05",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6ad054fdb7541b00018b35a3",
+   "type": "concert"
+  },
+  {
+   "venue": "The Chelsea",
+   "title": "Ron White",
+   "date": "2026-12-05",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/ron-white-las-vegas-nevada-12-05-2026/event/17006521E5AC78A6",
+   "type": "arts"
+  },
+  {
+   "venue": "Pearl Concert Theater",
+   "title": "Brett Young",
+   "date": "2026-12-05",
+   "time": "21:00:00",
+   "url": "https://www.axs.com/events/1646143/brett-young-tickets?skin=palmscasinoresort",
+   "type": "concert"
+  },
+  {
+   "venue": "Voltaire",
+   "title": "Dita Von Teese",
+   "date": "2026-12-05",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/dita-von-teese-las-vegas-nevada-12-05-2026/event/17006513D3BD49AC",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T01:15:54.735Z",
+    "from": 72.2
+   }
+  },
+  {
+   "venue": "Golden Nugget Showroom",
+   "title": "Sammy Kershaw",
+   "date": "2026-12-05",
+   "time": "22:00:00",
+   "url": "https://www.ticketmaster.com/sammy-kershaw-las-vegas-nevada-12-05-2026/event/170064D1DDE7F427",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-02T01:16:14.971Z",
+    "from": 220.61
+   },
+   "soldOut": true
   }
  ]
 }
