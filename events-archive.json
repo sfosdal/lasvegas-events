@@ -5873,6 +5873,129 @@
     "from": 220.61
    },
    "soldOut": true
+  },
+  {
+   "venue": "Las Vegas Motor Speedway",
+   "title": "Import Face-Off (IFO)",
+   "date": "2026-12-06",
+   "time": "",
+   "url": "https://www.lvms.com/events/",
+   "type": "sports"
+  },
+  {
+   "venue": "T-Mobile Arena",
+   "title": "Vegas Vanguards vs. Detroit Clutch",
+   "date": "2026-12-06",
+   "time": "17:00:00",
+   "url": "https://www.t-mobilearena.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "Thomas & Mack Center",
+   "title": "National Finals Rodeo",
+   "date": "2026-12-06",
+   "time": "17:45:00",
+   "url": "https://www.thomasandmack.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "South Point Showroom",
+   "title": "Miss Rodeo America Pageant",
+   "date": "2026-12-06",
+   "time": "19:00",
+   "url": "https://am.ticketmaster.com/southpoint/buy?id=MzE=",
+   "type": "concert"
+  },
+  {
+   "venue": "PH Live",
+   "title": "Jeff Dunham: Inappropriate Contact",
+   "date": "2026-12-06",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/jeff-dunham-inappropriate-contact-las-vegas-nevada-12-06-2026/event/39006358CB039D42",
+   "type": "arts",
+   "tickets": {
+    "box": 269,
+    "resale": 0,
+    "checked": "2026-12-04T23:23:06.376Z",
+    "from": 39.95
+   }
+  },
+  {
+   "venue": "Pearl Concert Theater",
+   "title": "Secret Santa Jam w/ Charles Wesley Godwin",
+   "date": "2026-12-06",
+   "time": "19:00:00",
+   "url": "http://www.palms.com/pearl-theater.html"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Night Lovell",
+   "date": "2026-12-06",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/night-lovell-las-vegas-nevada-12-06-2026/event/17006534D7F7BB2E",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-10-27T17:18:13.557Z"
+  },
+  {
+   "venue": "Brooklyn Bowl",
+   "title": "Baby Bash, Lil Rob, NB Ridaz, Amanda Perez & Big Gemini",
+   "date": "2026-12-06",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/baby-bash-lil-rob-nb-ridaz-las-vegas-nevada-12-06-2026/event/17006534FD98F0E4",
+   "type": "concert",
+   "tickets": {
+    "box": 160,
+    "resale": 0,
+    "checked": "2026-12-04T23:23:29.398Z",
+    "from": 54
+   }
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Deuces Wild",
+   "date": "2026-12-06",
+   "time": "20:00",
+   "url": "",
+   "type": "concert"
+  },
+  {
+   "venue": "Voltaire",
+   "title": "Dita Von Teese",
+   "date": "2026-12-06",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/dita-von-teese-las-vegas-nevada-12-06-2026/event/17006513D3BF49B8",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T23:23:49.486Z",
+    "from": 72.2
+   }
+  },
+  {
+   "venue": "Resorts World Theatre",
+   "title": "Riley Green - Ages 21+",
+   "date": "2026-12-06",
+   "time": "20:30:00",
+   "url": "https://www.rwlasvegas.com/entertainment/",
+   "type": "concert"
+  },
+  {
+   "venue": "Golden Nugget Showroom",
+   "title": "Ray Wylie Hubbard",
+   "date": "2026-12-06",
+   "time": "22:00:00",
+   "url": "https://www.ticketmaster.com/ray-wylie-hubbard-las-vegas-nevada-12-06-2026/event/17006481D640F0AB",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-02T20:41:09.156Z",
+    "from": 127.6
+   },
+   "soldOut": true
   }
  ]
 }
