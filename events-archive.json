@@ -5996,6 +5996,36 @@
     "from": 127.6
    },
    "soldOut": true
+  },
+  {
+   "venue": "Fontainebleau",
+   "title": "Rodeo Quincy Fashion Show - \"From Sea to Shining Sea\"",
+   "date": "2026-12-07",
+   "time": "11:00:00",
+   "url": "https://www.ticketmaster.com/rodeo-quincy-fashion-show-from-sea-las-vegas-nevada-12-07-2026/event/17006536DA6383E8",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T23:37:31.867Z",
+    "from": 50
+   }
+  },
+  {
+   "venue": "Thomas & Mack Center",
+   "title": "National Finals Rodeo",
+   "date": "2026-12-07",
+   "time": "17:45:00",
+   "url": "https://www.thomasandmack.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Golden Nugget Showroom",
+   "title": "Neal McCoy",
+   "date": "2026-12-07",
+   "time": "22:00:00",
+   "url": "https://www.ticketmaster.com/neal-mccoy-las-vegas-nevada-12-07-2026/event/17006481D874F642",
+   "type": "concert"
   }
  ]
 }
