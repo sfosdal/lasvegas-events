@@ -6026,6 +6026,29 @@
    "time": "22:00:00",
    "url": "https://www.ticketmaster.com/neal-mccoy-las-vegas-nevada-12-07-2026/event/17006481D874F642",
    "type": "concert"
+  },
+  {
+   "venue": "Thomas & Mack Center",
+   "title": "National Finals Rodeo",
+   "date": "2026-12-08",
+   "time": "17:45:00",
+   "url": "https://www.thomasandmack.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Golden Nugget Showroom",
+   "title": "Mark Chesnutt",
+   "date": "2026-12-08",
+   "time": "22:00:00",
+   "url": "https://www.ticketmaster.com/mark-chesnutt-las-vegas-nevada-12-08-2026/event/170064B6A95DAD34",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-07T23:49:32.826Z",
+    "from": 113.29
+   },
+   "soldOut": true
   }
  ]
 }
