@@ -6049,6 +6049,83 @@
     "from": 113.29
    },
    "soldOut": true
+  },
+  {
+   "venue": "Thomas & Mack Center",
+   "title": "National Finals Rodeo",
+   "date": "2026-12-09",
+   "time": "17:45:00",
+   "url": "https://www.thomasandmack.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Lee's Family Forum",
+   "title": "Henderson Silver Knights vs. Bakersfield Condors",
+   "date": "2026-12-09",
+   "time": "19:00:00",
+   "url": "https://www.leesfamilyforum.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "Fontainebleau",
+   "title": "Victoria Monét: Frequency Of Love Tour",
+   "date": "2026-12-09",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/victoria-monet-frequency-of-love-tour-las-vegas-nevada-12-09-2026/event/1700652423795D4D",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-12-09T20:41:01.736Z",
+   "tickets": {
+    "box": 1305,
+    "resale": 51,
+    "checked": "2026-12-09T02:45:58.474Z",
+    "from": 17
+   }
+  },
+  {
+   "venue": "Encore Theater",
+   "title": "Nate Bargatze Live",
+   "date": "2026-12-09",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/nate-bargatze-live-las-vegas-nevada-12-09-2026/event/170064FDAF8AD037",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-09T02:46:18.589Z",
+    "from": 354
+   }
+  },
+  {
+   "venue": "Resorts World Theatre",
+   "title": "Lee Brice - Ages 21+",
+   "date": "2026-12-09",
+   "time": "20:30:00",
+   "url": "https://www.rwlasvegas.com/entertainment/",
+   "type": "concert"
+  },
+  {
+   "venue": "Virgin Theater",
+   "title": "Casey Donahew Band w/ Josh Abbott Band",
+   "date": "2026-12-09",
+   "time": "20:30:00",
+   "url": "https://virginhotelslv.com/venue/the-theater/",
+   "type": "concert"
+  },
+  {
+   "venue": "Golden Nugget Showroom",
+   "title": "Bellamy Brothers",
+   "date": "2026-12-09",
+   "time": "22:00:00",
+   "url": "https://www.ticketmaster.com/bellamy-brothers-las-vegas-nevada-12-09-2026/event/17006481DA0DFBCF",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-09T02:46:38.781Z",
+    "from": 208.69
+   },
+   "soldOut": true
   }
  ]
 }
