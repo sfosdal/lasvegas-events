@@ -6126,6 +6126,141 @@
     "from": 208.69
    },
    "soldOut": true
+  },
+  {
+   "venue": "Thomas & Mack Center",
+   "title": "National Finals Rodeo",
+   "date": "2026-12-10",
+   "time": "17:45:00",
+   "url": "https://www.thomasandmack.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "T-Mobile Arena",
+   "title": "Vegas Vanguards vs. Minnesota Frost",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://www.t-mobilearena.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "Westgate International Theater",
+   "title": "Barry Manilow",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-12-10-2026/event/170062F0FD6D6378",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:36:30.112Z",
+    "from": 93.74
+   }
+  },
+  {
+   "venue": "Brooklyn Bowl",
+   "title": "Wyatt Flores",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/wyatt-flores-las-vegas-nevada-12-10-2026/event/17006512998A8B55",
+   "type": "concert",
+   "tickets": {
+    "box": 1216,
+    "resale": 0,
+    "checked": "2026-12-10T00:36:32.149Z",
+    "from": 40.5
+   }
+  },
+  {
+   "venue": "The Usual Place",
+   "title": "Helen Trout Celebration Of Life - Night 1",
+   "date": "2026-12-10",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6b1011264e51950001ddd354",
+   "end": "23:45",
+   "type": "concert"
+  },
+  {
+   "venue": "The Colosseum",
+   "title": "Thomas Rhett",
+   "date": "2026-12-10",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/thomas-rhett-las-vegas-nevada-12-10-2026/event/390064F0DD0B63D3",
+   "type": "concert",
+   "tickets": {
+    "box": 553,
+    "resale": 183,
+    "checked": "2026-12-10T00:36:34.441Z",
+    "from": 29.59
+   }
+  },
+  {
+   "venue": "Encore Theater",
+   "title": "Nate Bargatze Live",
+   "date": "2026-12-10",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/nate-bargatze-live-las-vegas-nevada-12-10-2026/event/170064FDAF8ED03E",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:36:54.644Z",
+    "from": 153.65
+   }
+  },
+  {
+   "venue": "Voltaire",
+   "title": "Dita Von Teese",
+   "date": "2026-12-10",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/dita-von-teese-las-vegas-nevada-12-10-2026/event/17006513D3C149C2",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:37:14.864Z",
+    "from": 72.2
+   }
+  },
+  {
+   "venue": "Resorts World Theatre",
+   "title": "Riley Green - Ages 21+",
+   "date": "2026-12-10",
+   "time": "20:30:00",
+   "url": "https://www.rwlasvegas.com/entertainment/",
+   "type": "concert"
+  },
+  {
+   "venue": "Virgin Theater",
+   "title": "Gavin Adcock",
+   "date": "2026-12-10",
+   "time": "20:30:00",
+   "url": "https://virginhotelslv.com/venue/the-theater/",
+   "type": "concert"
+  },
+  {
+   "venue": "Pearl Concert Theater",
+   "title": "Midland",
+   "date": "2026-12-10",
+   "time": "20:30:00",
+   "url": "https://www.axs.com/events/1683903/midland-tickets?skin=palmscasinoresort",
+   "type": "concert"
+  },
+  {
+   "venue": "Golden Nugget Showroom",
+   "title": "Bellamy Brothers",
+   "date": "2026-12-10",
+   "time": "22:00:00",
+   "url": "https://www.ticketmaster.com/bellamy-brothers-las-vegas-nevada-12-10-2026/event/17006481DA12FBDB",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-08T20:56:30.311Z",
+    "from": 124.02
+   },
+   "soldOut": true
   }
  ]
 }
