@@ -6261,6 +6261,181 @@
     "from": 124.02
    },
    "soldOut": true
+  },
+  {
+   "venue": "Fontainebleau",
+   "title": "Creed",
+   "date": "2026-12-11",
+   "time": "",
+   "url": "https://www.fontainebleaulasvegas.com/entertainment/creed/",
+   "type": "concert"
+  },
+  {
+   "venue": "Grey Witch",
+   "title": "Helen Trout Celebration Of Life",
+   "date": "2026-12-11",
+   "time": "16:00",
+   "url": "https://dice.fm/event/6b100ca507f5610001edd5cc",
+   "end": "23:45",
+   "type": "concert"
+  },
+  {
+   "venue": "Thomas & Mack Center",
+   "title": "National Finals Rodeo",
+   "date": "2026-12-11",
+   "time": "17:45:00",
+   "url": "https://www.thomasandmack.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Phil Stendek",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "url": "",
+   "type": "concert"
+  },
+  {
+   "venue": "PH Live",
+   "title": "Rocker Steiner's Hell On Wheels Party featuring Koe Wetzel",
+   "date": "2026-12-11",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/rocker-steiners-hell-on-wheels-party-las-vegas-nevada-12-11-2026/event/39006506E9356649",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T01:34:45.164Z",
+    "from": 65.55
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Fontainebleau",
+   "title": "Creed - Creedmas",
+   "date": "2026-12-11",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/creed-creedmas-las-vegas-nevada-12-11-2026/event/17006506DF718610",
+   "type": "concert",
+   "tickets": {
+    "box": 18,
+    "resale": 79,
+    "checked": "2026-12-10T01:34:48.530Z",
+    "from": 85
+   }
+  },
+  {
+   "venue": "Encore Theater",
+   "title": "Nate Bargatze Live",
+   "date": "2026-12-11",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/nate-bargatze-live-las-vegas-nevada-12-11-2026/event/170064FDAF91D043",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:35:08.742Z",
+    "from": 153.65
+   }
+  },
+  {
+   "venue": "Westgate International Theater",
+   "title": "Barry Manilow",
+   "date": "2026-12-11",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-12-11-2026/event/170062F0FD6F637A",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:35:28.753Z",
+    "from": 80.84
+   }
+  },
+  {
+   "venue": "Palazzo Theatre",
+   "title": "Showgirls 30th Anniversary w/ Elizabeth Berkley",
+   "date": "2026-12-11",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/showgirls-30th-anniversary-w-elizabeth-berkley-las-vegas-nevada-12-11-2026/event/17006435E06B6F4D",
+   "age21": true,
+   "status": "cancelled",
+   "statusSince": "2026-10-14T20:41:37.836Z"
+  },
+  {
+   "venue": "Sphere",
+   "title": "Eagles Live at Sphere",
+   "date": "2026-12-11",
+   "time": "20:30:00",
+   "url": "https://www.ticketmaster.com/eagles-live-at-sphere-las-vegas-nevada-12-11-2026/event/17006483D6FAFC60",
+   "type": "concert",
+   "tickets": {
+    "box": 254,
+    "resale": 0,
+    "checked": "2026-12-10T01:35:51.432Z",
+    "from": 243.5
+   }
+  },
+  {
+   "venue": "The Venetian Theatre",
+   "title": "Thuy Nga Live",
+   "date": "2026-12-11",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/thuy-nga-live-las-vegas-nevada-12-11-2026/event/17006532C57D6F68",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T01:36:11.512Z",
+    "from": 238.5
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Voltaire",
+   "title": "Dita Von Teese",
+   "date": "2026-12-11",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/dita-von-teese-las-vegas-nevada-12-11-2026/event/17006513D3C349CA",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:36:31.720Z",
+    "from": 72.2
+   }
+  },
+  {
+   "venue": "Brooklyn Bowl",
+   "title": "Hooey Presents: Turnpike Troubadours",
+   "date": "2026-12-11",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/hooey-presents-turnpike-troubadours-las-vegas-nevada-12-11-2026/event/170064FCD16931A8",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 72,
+    "checked": "2026-12-10T01:36:34.392Z",
+    "from": 133
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Golden Nugget Showroom",
+   "title": "Pam Tillis & Lorrie Morgan, The Grits And Glamour Tour",
+   "date": "2026-12-11",
+   "time": "22:00:00",
+   "url": "https://www.ticketmaster.com/pam-tillis-lorrie-morgan-the-grits-las-vegas-nevada-12-11-2026/event/170064B6AD68BCAA",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T01:36:54.612Z",
+    "from": 166.95
+   },
+   "soldOut": true
   }
  ]
 }
