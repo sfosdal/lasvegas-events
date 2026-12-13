@@ -6436,6 +6436,238 @@
     "from": 166.95
    },
    "soldOut": true
+  },
+  {
+   "venue": "T-Mobile Arena",
+   "title": "UFC 335: Oliveira vs Lopes",
+   "date": "2026-12-12",
+   "time": "",
+   "url": "https://www.t-mobilearena.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "Las Vegas Motor Speedway",
+   "title": "USLCI Legends Road Course Series",
+   "date": "2026-12-12",
+   "time": "",
+   "url": "https://www.lvms.com/events/",
+   "type": "sports"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Dylan Laube Public Apperance and Signing",
+   "date": "2026-12-12",
+   "time": "16:00",
+   "url": "https://www.ticketor.com/leagueofbandits/tickets/the-bandit-presents-dylan-laube-st-rb-las-vegas-raiders-373250#buy",
+   "type": "concert"
+  },
+  {
+   "venue": "Thomas & Mack Center",
+   "title": "National Finals Rodeo",
+   "date": "2026-12-12",
+   "time": "17:45:00",
+   "url": "https://www.thomasandmack.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Grey Witch",
+   "title": "Alison's Halo West Coast Tour 2026",
+   "date": "2026-12-12",
+   "time": "18:30",
+   "url": "https://dice.fm/event/6aacb348330fb4000160ab15",
+   "end": "22:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Westgate International Theater",
+   "title": "Barry Manilow",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-12-12-2026/event/170062F0FD72638A",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:56:48.646Z",
+    "from": 80.84
+   }
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Syd: Beard Tour",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/syd-beard-tour-las-vegas-nevada-12-12-2026/event/1700652BA040CF61",
+   "type": "concert"
+  },
+  {
+   "venue": "Encore Theater",
+   "title": "Nate Bargatze Live",
+   "date": "2026-12-12",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/nate-bargatze-live-las-vegas-nevada-12-12-2026/event/170064FDAF95D049",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-07T01:41:43.416Z",
+    "from": 413
+   }
+  },
+  {
+   "venue": "The Venetian Theatre",
+   "title": "Thuy Nga Live",
+   "date": "2026-12-12",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/thuy-nga-live-las-vegas-nevada-12-12-2026/event/17006532C5816F76",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T01:57:49.188Z",
+    "from": 238.5
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Phil Stendek",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "url": "",
+   "type": "concert"
+  },
+  {
+   "venue": "The Colosseum",
+   "title": "Thomas Rhett",
+   "date": "2026-12-12",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/thomas-rhett-las-vegas-nevada-12-12-2026/event/390064F0DD1063E1",
+   "type": "concert",
+   "tickets": {
+    "box": 509,
+    "resale": 256,
+    "checked": "2026-12-10T01:57:51.626Z",
+    "from": 29.59
+   }
+  },
+  {
+   "venue": "Fontainebleau",
+   "title": "Creed - Creedmas",
+   "date": "2026-12-12",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/creed-creedmas-las-vegas-nevada-12-12-2026/event/17006506DF77861D",
+   "type": "concert",
+   "tickets": {
+    "box": 22,
+    "resale": 138,
+    "checked": "2026-12-10T01:57:54.792Z",
+    "from": 85
+   }
+  },
+  {
+   "venue": "Palazzo Theatre",
+   "title": "Iliza Shlesinger: Live in Las Vegas",
+   "date": "2026-12-12",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/iliza-shlesinger-live-in-las-vegas-las-vegas-nevada-12-12-2026/event/1700643CC6197E10",
+   "type": "arts",
+   "tickets": {
+    "box": 289,
+    "resale": 0,
+    "checked": "2026-12-10T01:57:56.880Z",
+    "from": 45
+   }
+  },
+  {
+   "venue": "Sphere",
+   "title": "Eagles Live at Sphere",
+   "date": "2026-12-12",
+   "time": "20:30:00",
+   "url": "https://www.ticketmaster.com/eagles-live-at-sphere-las-vegas-nevada-12-12-2026/event/17006483D8300BC7",
+   "type": "concert",
+   "tickets": {
+    "box": 69,
+    "resale": 0,
+    "checked": "2026-12-10T01:57:59.519Z",
+    "from": 243.5
+   }
+  },
+  {
+   "venue": "Resorts World Theatre",
+   "title": "Sheryl Crow - Ages 21+",
+   "date": "2026-12-12",
+   "time": "20:30:00",
+   "url": "https://www.rwlasvegas.com/entertainment/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Chelsea",
+   "title": "Hudson Westbrook: The Hits Me Tour",
+   "date": "2026-12-12",
+   "time": "20:30:00",
+   "url": "https://www.ticketmaster.com/hudson-westbrook-the-hits-me-tour-las-vegas-nevada-12-12-2026/event/1700651F82C16E43",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:58:19.531Z",
+    "from": 71.4
+   }
+  },
+  {
+   "venue": "Virgin Theater",
+   "title": "Sam Barber",
+   "date": "2026-12-12",
+   "time": "20:30:00",
+   "url": "https://virginhotelslv.com/venue/the-theater/",
+   "type": "concert"
+  },
+  {
+   "venue": "Voltaire",
+   "title": "Dita Von Teese",
+   "date": "2026-12-12",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/dita-von-teese-las-vegas-nevada-12-12-2026/event/17006513D3C449E2",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:58:39.589Z",
+    "from": 72.2
+   }
+  },
+  {
+   "venue": "Golden Nugget Showroom",
+   "title": "Jamey Johnson",
+   "date": "2026-12-12",
+   "time": "22:00:00",
+   "url": "https://www.ticketmaster.com/jamey-johnson-las-vegas-nevada-12-12-2026/event/170064CBFE2C7463",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-12-10T20:40:38.222Z",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T01:58:59.603Z",
+    "from": 312.44
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Encore Theater",
+   "title": "Nate Bargatze Live",
+   "date": "2026-12-12",
+   "time": "22:30:00",
+   "url": "https://www.ticketmaster.com/nate-bargatze-live-las-vegas-nevada-12-12-2026/event/170064FDAF99D058",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:59:19.706Z",
+    "from": 113.29
+   }
   }
  ]
 }
