@@ -6668,6 +6668,98 @@
     "checked": "2026-12-10T01:59:19.706Z",
     "from": 113.29
    }
+  },
+  {
+   "venue": "Las Vegas Motor Speedway",
+   "title": "USLCI Legends Road Course Series",
+   "date": "2026-12-13",
+   "time": "",
+   "url": "https://www.lvms.com/events/",
+   "type": "sports"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Gospel Brunch",
+   "date": "2026-12-13",
+   "time": "10:00:00",
+   "url": "https://www.ticketmaster.com/gospel-brunch-las-vegas-nevada-12-13-2026/event/1700652C0F95E9B2",
+   "type": "concert"
+  },
+  {
+   "venue": "Allegiant Stadium",
+   "title": "Las Vegas Raiders vs. Los Angeles Chargers",
+   "date": "2026-12-13",
+   "time": "13:05:00",
+   "url": "https://www.ticketmaster.com/las-vegas-raiders-vs-los-angeles-las-vegas-nevada-12-13-2026/event/1700646CC3D4C40E",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "CBS"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T02:13:56.218Z",
+    "from": 147.56
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Brooklyn Bowl",
+   "title": "Violent Femmes: 45 Years of Violent Femmes Tour",
+   "date": "2026-12-13",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/violent-femmes-45-years-of-violent-las-vegas-nevada-12-13-2026/event/17006491A8C62D28",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 28,
+    "checked": "2026-12-10T02:13:59.084Z",
+    "from": 114
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Golden Nugget Showroom",
+   "title": "TJ Fevella",
+   "date": "2026-12-13",
+   "time": "20:00",
+   "url": "https://www.goldennugget.com/las-vegas/entertainment/entertainers/tj-fevella/",
+   "type": "concert"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Deuces Wild",
+   "date": "2026-12-13",
+   "time": "20:00",
+   "url": "",
+   "type": "concert"
+  },
+  {
+   "venue": "Fontainebleau",
+   "title": "Triumph: The Rock & Roll Machine Reloaded Tour",
+   "date": "2026-12-13",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/triumph-the-rock-roll-machine-reloaded-las-vegas-nevada-12-13-2026/event/1700650BF33C13E3",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-10-31T05:10:11.288Z"
+  },
+  {
+   "venue": "Voltaire",
+   "title": "Dita Von Teese",
+   "date": "2026-12-13",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/dita-von-teese-las-vegas-nevada-12-13-2026/event/17006513D3C649E7",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T02:14:29.594Z",
+    "from": 72.2
+   }
   }
  ]
 }
