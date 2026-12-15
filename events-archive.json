@@ -6760,6 +6760,42 @@
     "checked": "2026-12-10T02:14:29.594Z",
     "from": 72.2
    }
+  },
+  {
+   "venue": "Lee's Family Forum",
+   "title": "Jack Jones Classic",
+   "date": "2026-12-14",
+   "time": "18:00",
+   "url": "https://leesfamilyforum.com/jack-jones-classic/",
+   "type": "sports"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "BenDeLaCreme Presents The Jinkx & DeLa Holiday Show",
+   "date": "2026-12-14",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/bendelacreme-presents-the-jinkx-dela-holiday-las-vegas-nevada-12-14-2026/event/170064D227AB99E4",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-07T02:11:51.744Z",
+    "from": 132.75
+   }
+  },
+  {
+   "venue": "Palazzo Theatre",
+   "title": "Mondays Dark with Mark Shunock 13 Anniversary Bash!",
+   "date": "2026-12-14",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/mondays-dark-with-mark-shunock-13-las-vegas-nevada-12-14-2026/event/17006519BF10E9C0",
+   "type": "arts",
+   "tickets": {
+    "box": 155,
+    "resale": 0,
+    "checked": "2026-12-10T02:31:47.127Z",
+    "from": 20
+   }
   }
  ]
 }
