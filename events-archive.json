@@ -6796,6 +6796,51 @@
     "checked": "2026-12-10T02:31:47.127Z",
     "from": 20
    }
+  },
+  {
+   "venue": "Grey Witch",
+   "title": "Eyes Set To Kill",
+   "date": "2026-12-15",
+   "time": "18:00",
+   "url": "https://dice.fm/event/6a7262b1ec237600014f32c2",
+   "end": "22:00",
+   "type": "concert"
+  },
+  {
+   "venue": "South Point Showroom",
+   "title": "Human Nature Christmas Motown & More",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "url": "https://am.ticketmaster.com/southpoint/buy?id=MjY1",
+   "type": "concert"
+  },
+  {
+   "venue": "Brooklyn Bowl",
+   "title": "Baby Smoove Live!",
+   "date": "2026-12-15",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/baby-smoove-live-las-vegas-nevada-12-15-2026/event/1700652B210989E3",
+   "type": "concert",
+   "tickets": {
+    "box": 970,
+    "resale": 0,
+    "checked": "2026-12-16T01:02:23.936Z",
+    "from": 49
+   }
+  },
+  {
+   "venue": "South Point Showroom",
+   "title": "Human Nature: Christmas, Motown & More",
+   "date": "2026-12-15",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/human-nature-christmas-motown-more-las-vegas-nevada-12-15-2026/event/17006528FC773607",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:13:14.031Z",
+    "from": 48.28
+   }
   }
  ]
 }
