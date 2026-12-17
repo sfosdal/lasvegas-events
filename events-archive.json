@@ -6841,6 +6841,65 @@
     "checked": "2026-12-15T07:13:14.031Z",
     "from": 48.28
    }
+  },
+  {
+   "venue": "24 Oxford",
+   "title": "Open Mic Season 21 Finale",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "url": "https://virginhotelslv.com/event/open-mic-season-21-finale/",
+   "type": "concert"
+  },
+  {
+   "venue": "South Point Showroom",
+   "title": "Human Nature Christmas Motown & More",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "url": "https://am.ticketmaster.com/southpoint/buy?id=MjY1",
+   "type": "concert"
+  },
+  {
+   "venue": "T-Mobile Arena",
+   "title": "Vegas Golden Knights vs. San Jose Sharks",
+   "date": "2026-12-16",
+   "time": "19:00:00",
+   "url": "https://www.t-mobilearena.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "TNT",
+     "truTV",
+     "HBO MAX"
+    ]
+   }
+  },
+  {
+   "venue": "The Venetian Theatre",
+   "title": "Lindsey Stirling: The Snow Waltz Tour",
+   "date": "2026-12-16",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/lindsey-stirling-the-snow-waltz-tour-las-vegas-nevada-12-16-2026/event/170064FDCC041DAE",
+   "type": "concert",
+   "tickets": {
+    "box": 282,
+    "resale": 20,
+    "checked": "2026-12-15T07:19:30.949Z",
+    "from": 65
+   }
+  },
+  {
+   "venue": "South Point Showroom",
+   "title": "Human Nature: Christmas, Motown & More",
+   "date": "2026-12-16",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/human-nature-christmas-motown-more-las-vegas-nevada-12-16-2026/event/17006528FC7A360C",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:19:51.142Z",
+    "from": 48.28
+   }
   }
  ]
 }
