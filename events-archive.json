@@ -6900,6 +6900,75 @@
     "checked": "2026-12-15T07:19:51.142Z",
     "from": 48.28
    }
+  },
+  {
+   "venue": "Orleans Arena",
+   "title": "Tarkanian Classic Basketball Tournament",
+   "date": "2026-12-17",
+   "time": "",
+   "url": "https://am.ticketmaster.com/boydgaming/buy/2026-Tarkanian-Classic",
+   "type": "sports"
+  },
+  {
+   "venue": "South Point Showroom",
+   "title": "Human Nature Christmas Motown & More",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "url": "https://am.ticketmaster.com/southpoint/buy?id=MjY1",
+   "type": "concert"
+  },
+  {
+   "venue": "Westgate International Theater",
+   "title": "Barry Manilow",
+   "date": "2026-12-17",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-12-17-2026/event/170062F0FD75638E",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-11-12T20:38:25.298Z"
+  },
+  {
+   "venue": "South Point Showroom",
+   "title": "Human Nature: Christmas, Motown & More",
+   "date": "2026-12-17",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/human-nature-christmas-motown-more-las-vegas-nevada-12-17-2026/event/17006528FC7C3611",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:27:10.845Z",
+    "from": 48.28
+   }
+  },
+  {
+   "venue": "Encore Theater",
+   "title": "Love Actually In Concert",
+   "date": "2026-12-17",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/love-actually-in-concert-las-vegas-nevada-12-17-2026/event/17006521DAA65940",
+   "type": "movie",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:27:31.040Z",
+    "from": 61.04
+   }
+  },
+  {
+   "venue": "Voltaire",
+   "title": "Dita Von Teese",
+   "date": "2026-12-17",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/dita-von-teese-las-vegas-nevada-12-17-2026/event/17006513D3C749F5",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:27:51.264Z",
+    "from": 72.2
+   }
   }
  ]
 }
