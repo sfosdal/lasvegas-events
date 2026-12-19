@@ -6969,6 +6969,134 @@
     "checked": "2026-12-15T07:27:51.264Z",
     "from": 72.2
    }
+  },
+  {
+   "venue": "Pearl Concert Theater",
+   "title": "LFA: Legacy Fighting Alliance 248",
+   "date": "2026-12-18",
+   "time": "16:30:00",
+   "url": "https://www.palms.com/entertainment",
+   "type": "sports"
+  },
+  {
+   "venue": "Lee's Family Forum",
+   "title": "Desert Dogs vs Knighthawks",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "url": "https://leesfamilyforum.com/desert-dogs-vs-knighthawks-december-18-2026/",
+   "type": "sports"
+  },
+  {
+   "venue": "T-Mobile Arena",
+   "title": "Vegas Golden Knights vs. New York Islanders",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://www.t-mobilearena.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "SN",
+     "SCRIPPS"
+    ]
+   }
+  },
+  {
+   "venue": "The Venetian Theatre",
+   "title": "Lindsey Stirling: The Snow Waltz Tour",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/lindsey-stirling-the-snow-waltz-tour-las-vegas-nevada-12-18-2026/event/170064FDCC121E0B",
+   "type": "concert",
+   "tickets": {
+    "box": 383,
+    "resale": 23,
+    "checked": "2026-12-07T21:30:13.875Z",
+    "from": 65
+   }
+  },
+  {
+   "venue": "Brooklyn Bowl",
+   "title": "Trippie Redd - The Non-disclosure Agreement Tour",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/trippie-redd-the-nondisclosure-agreement-tour-las-vegas-nevada-12-18-2026/event/17006531825A7520",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 54,
+    "checked": "2026-12-15T07:48:26.124Z",
+    "from": 111
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "South Point Showroom",
+   "title": "Human Nature: Christmas, Motown & More",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/human-nature-christmas-motown-more-las-vegas-nevada-12-18-2026/event/17006528FC7E361A",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:48:46.305Z",
+    "from": 48.28
+   }
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Jeff Outlaw",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "url": "",
+   "type": "concert"
+  },
+  {
+   "venue": "Backstage Bar & Billiards",
+   "title": "Ladies In Lace",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6ae3c620bafbd50001646453",
+   "type": "concert"
+  },
+  {
+   "venue": "Westgate International Theater",
+   "title": "Barry Manilow",
+   "date": "2026-12-18",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-12-18-2026/event/170062F0FD786391",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-11-12T20:38:25.298Z"
+  },
+  {
+   "venue": "PH Live",
+   "title": "Jeezy: The Legend of The Snowman",
+   "date": "2026-12-18",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/jeezy-the-legend-of-the-snowman-las-vegas-nevada-12-18-2026/event/39006497FB68E7DC",
+   "type": "concert",
+   "tickets": {
+    "box": 454,
+    "resale": 252,
+    "checked": "2026-12-15T08:05:16.113Z",
+    "from": 130
+   }
+  },
+  {
+   "venue": "Voltaire",
+   "title": "Dita Von Teese",
+   "date": "2026-12-18",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/dita-von-teese-las-vegas-nevada-12-18-2026/event/17006513D3C949FD",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T08:05:36.283Z",
+    "from": 72.2
+   }
   }
  ]
 }
