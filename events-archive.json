@@ -7097,6 +7097,139 @@
     "checked": "2026-12-15T08:05:36.283Z",
     "from": 72.2
    }
+  },
+  {
+   "venue": "Las Vegas Motor Speedway",
+   "title": "USLCI Legends Road Course Series",
+   "date": "2026-12-19",
+   "time": "",
+   "url": "https://www.lvms.com/events/",
+   "type": "sports"
+  },
+  {
+   "venue": "Lee's Family Forum",
+   "title": "Henderson Silver Knights vs. Ontario Reign",
+   "date": "2026-12-19",
+   "time": "18:00:00",
+   "url": "https://www.leesfamilyforum.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "South Point Showroom",
+   "title": "The Swinging Bronx Wanderers Christmas",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "url": "https://am.ticketmaster.com/southpoint/buy?id=Mzcx",
+   "type": "concert"
+  },
+  {
+   "venue": "Westgate International Theater",
+   "title": "Barry Manilow",
+   "date": "2026-12-19",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/barry-manilow-las-vegas-nevada-12-19-2026/event/170062F0FD7C6393",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-11-12T20:38:25.298Z"
+  },
+  {
+   "venue": "T-Mobile Arena",
+   "title": "Olivia Rodrigo w/ Devon Again",
+   "date": "2026-12-19",
+   "time": "19:00:00",
+   "url": "http://www.t-mobilearena.com",
+   "type": "concert"
+  },
+  {
+   "venue": "The Venetian Theatre",
+   "title": "Lindsey Stirling: The Snow Waltz Tour",
+   "date": "2026-12-19",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/lindsey-stirling-the-snow-waltz-tour-las-vegas-nevada-12-19-2026/event/170064FDCC0A1DD9",
+   "type": "concert",
+   "tickets": {
+    "box": 4,
+    "resale": 39,
+    "checked": "2026-12-19T00:33:37.460Z",
+    "from": 149.95
+   }
+  },
+  {
+   "venue": "Grey Witch",
+   "title": "Friends-Más: A Variety Show Celebration of Chosen Family",
+   "date": "2026-12-19",
+   "time": "19:15",
+   "url": "https://dice.fm/event/6b0e50d4a500390001aff9a9",
+   "end": "23:15",
+   "type": "concert"
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Phil Stendek",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "url": "",
+   "type": "concert"
+  },
+  {
+   "venue": "Dolby Live",
+   "title": "George Lam & Sally Yeh: We Are One",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/george-lam-sally-yeh-we-are-las-vegas-nevada-12-19-2026/event/2E006529A4124ABF",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-15T23:55:36.872Z",
+    "from": 357.75
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "PH Live",
+   "title": "Jeezy: The Legend of The Snowman",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/jeezy-the-legend-of-the-snowman-las-vegas-nevada-12-19-2026/event/39006497FB6EE7DE",
+   "type": "concert",
+   "tickets": {
+    "box": 524,
+    "resale": 193,
+    "checked": "2026-12-19T00:34:19.791Z",
+    "from": 170
+   }
+  },
+  {
+   "venue": "Fontainebleau",
+   "title": "Tyla - The A*POP World Tour",
+   "date": "2026-12-19",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/tyla-the-apop-world-tour-las-vegas-nevada-12-19-2026/event/170064F5EA2217B2",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-12-09T20:41:01.736Z",
+   "tickets": {
+    "box": 1679,
+    "resale": 69,
+    "checked": "2026-12-09T01:05:53.391Z",
+    "from": 65
+   }
+  },
+  {
+   "venue": "Voltaire",
+   "title": "Dita Von Teese",
+   "date": "2026-12-19",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/dita-von-teese-las-vegas-nevada-12-19-2026/event/17006513D3D04A0B",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T00:34:49.157Z",
+    "from": 72.2
+   }
   }
  ]
 }
