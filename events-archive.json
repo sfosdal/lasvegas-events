@@ -7230,6 +7230,123 @@
     "checked": "2026-12-19T00:34:49.157Z",
     "from": 72.2
    }
+  },
+  {
+   "venue": "Allegiant Stadium",
+   "title": "Super Bowl LXIII",
+   "date": "2026-12-20",
+   "time": "",
+   "url": "https://www.allegiantstadium.com/events/detail/super-bowl-lxiii",
+   "type": "sports"
+  },
+  {
+   "venue": "Las Vegas Motor Speedway",
+   "title": "USLCI Legends Road Course Series",
+   "date": "2026-12-20",
+   "time": "",
+   "url": "https://www.lvms.com/events/",
+   "type": "sports"
+  },
+  {
+   "venue": "Allegiant Stadium",
+   "title": "Las Vegas Raiders vs. Denver Broncos",
+   "date": "2026-12-20",
+   "time": "13:25:00",
+   "url": "https://www.ticketmaster.com/las-vegas-raiders-vs-denver-broncos-las-vegas-nevada-12-20-2026/event/1700646CC3B3C3BF",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "CBS"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T20:49:38.331Z",
+    "from": 216
+   }
+  },
+  {
+   "venue": "Lee's Family Forum",
+   "title": "Henderson Silver Knights vs. Ontario Reign",
+   "date": "2026-12-20",
+   "time": "17:00:00",
+   "url": "https://www.leesfamilyforum.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "T-Mobile Arena",
+   "title": "Olivia Rodrigo w/ Devon Again",
+   "date": "2026-12-20",
+   "time": "19:00:00",
+   "url": "http://www.t-mobilearena.com",
+   "type": "concert"
+  },
+  {
+   "venue": "South Point Showroom",
+   "title": "The Swinging Bronx Wanderers Christmas",
+   "date": "2026-12-20",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/the-swinging-bronx-wanderers-christmas-las-vegas-nevada-12-20-2026/event/17006528058C5162",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T20:49:58.445Z",
+    "from": 48.28
+   }
+  },
+  {
+   "venue": "House of Blues",
+   "title": "Phil Stendek",
+   "date": "2026-12-20",
+   "time": "20:00",
+   "url": "",
+   "type": "concert"
+  },
+  {
+   "venue": "Dolby Live",
+   "title": "George Lam & Sally Yeh: We Are One",
+   "date": "2026-12-20",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/george-lam-sally-yeh-we-are-las-vegas-nevada-12-20-2026/event/2E006529A41A4AC4",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T20:50:18.679Z",
+    "from": 243.27
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "PH Live",
+   "title": "Jeezy: The Legend of The Snowman",
+   "date": "2026-12-20",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/jeezy-the-legend-of-the-snowman-las-vegas-nevada-12-20-2026/event/39006497FB73E7E1",
+   "type": "concert",
+   "tickets": {
+    "box": 291,
+    "resale": 159,
+    "checked": "2026-12-20T20:50:22.181Z",
+    "from": 170
+   }
+  },
+  {
+   "venue": "Voltaire",
+   "title": "Dita Von Teese",
+   "date": "2026-12-20",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/dita-von-teese-las-vegas-nevada-12-20-2026/event/17006513D3D24A22",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T20:50:42.430Z",
+    "from": 72.2
+   }
   }
  ]
 }
